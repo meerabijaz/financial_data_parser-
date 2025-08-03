@@ -1,0 +1,981 @@
+{
+  "dataset_name": "KH_Bank_Sheet1",
+  "storage_info": {
+    "name": "KH_Bank_Sheet1",
+    "storage_type": "hybrid",
+    "metadata": {
+      "column_types": {
+        "GroupHeader.MessageIdentification": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 30,
+          "sample_values": [
+            "24CF7B20240515051922",
+            "24CF7B20240515051922",
+            "24CF7B20240515051922",
+            "24CF7B20240515051922",
+            "24CF7B20240515051922"
+          ]
+        },
+        "GroupHeader.CreationDateTime": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 30,
+          "sample_values": [
+            45427.30512,
+            45427.30512,
+            45427.30512,
+            45427.30512,
+            45427.30512
+          ],
+          "min_value": 45405.31692,
+          "max_value": 45446.33483,
+          "mean_value": 45425.493620753485,
+          "std_dev": 11.253050791542458
+        },
+        "Statement.Identification": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 69,
+          "sample_values": [
+            "00092/20240514",
+            "00092/20240514",
+            "00092/20240514",
+            "00092/20240514",
+            "00092/20240514"
+          ]
+        },
+        "Statement.LegalSequenceNumber": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 44,
+          "sample_values": [
+            92,
+            92,
+            92,
+            92,
+            92
+          ],
+          "min_value": "17",
+          "max_value": "104",
+          "mean_value": 88.3038493038493,
+          "std_dev": 13.537751463182925
+        },
+        "Statement.CreationDateTime": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 27,
+          "sample_values": [
+            45426.99999,
+            45426.99999,
+            45426.99999,
+            45426.99999,
+            45426.99999
+          ],
+          "min_value": 45404.99999,
+          "max_value": 45443.99999,
+          "mean_value": 45424.57329057329,
+          "std_dev": 11.30474619601444
+        },
+        "Statement.FromToDate.FromDateTime": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 27,
+          "sample_values": [
+            45426,
+            45426,
+            45426,
+            45426,
+            45426
+          ],
+          "min_value": "45404",
+          "max_value": "45443",
+          "mean_value": 45423.5733005733,
+          "std_dev": 11.30474619601444
+        },
+        "Statement.FromToDate.ToDateTime": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 27,
+          "sample_values": [
+            45426.99999,
+            45426.99999,
+            45426.99999,
+            45426.99999,
+            45426.99999
+          ],
+          "min_value": 45404.99999,
+          "max_value": 45443.99999,
+          "mean_value": 45424.57329057329,
+          "std_dev": 11.30474619601444
+        },
+        "Statement.Account.Identification.IBAN": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 7,
+          "sample_values": [
+            "HU51104040270002925200000006",
+            "HU51104040270002925200000006",
+            "HU50104040275052677055661001",
+            "HU25104040275052677055661063",
+            "HU25104040275052677055661063"
+          ]
+        },
+        "Statement.Account.Type.Proprietary": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 4,
+          "sample_values": [
+            "MA",
+            "MA",
+            "PA",
+            "MS",
+            "MS"
+          ]
+        },
+        "Statement.Account.Currency": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 4,
+          "sample_values": [
+            "HUF",
+            "HUF",
+            "EUR",
+            "HUF",
+            "HUF"
+          ]
+        },
+        "Statement.Account.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "account",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 5,
+          "sample_values": [
+            "Forint p\u00e9nzforgalmi banksz\u00e1mla - Pannonia Bio Z",
+            "Forint p\u00e9nzforgalmi banksz\u00e1mla - Pannonia Bio Z",
+            "V\u00e1llalati devizasz\u00e1mla - Pannonia Bio Z",
+            "K&H Credit transaction account - Pannonia Bio Z",
+            "K&H Credit transaction account - Pannonia Bio Z"
+          ]
+        },
+        "Statement.TransactionsSummary.TotalCreditEntries.Sum": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 104,
+          "sample_values": [
+            48848168.0,
+            48848168.0,
+            1152343.0,
+            48848168.0,
+            48848168.0
+          ],
+          "min_value": 0.0,
+          "max_value": 854121536.0,
+          "mean_value": 118773547.79837851,
+          "std_dev": 203424398.74448216
+        },
+        "Statement.TransactionsSummary.TotalDebitEntries.Sum": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 127,
+          "sample_values": [
+            673733.0,
+            673733.0,
+            0.0,
+            48848168.0,
+            48848168.0
+          ],
+          "min_value": 0.0,
+          "max_value": 986145600.0,
+          "mean_value": 179357725.64776054,
+          "std_dev": 289877380.0033632
+        },
+        "Statement.Entry.EntryReference": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 137,
+          "sample_values": [
+            1,
+            2,
+            1,
+            1,
+            2
+          ],
+          "min_value": "1",
+          "max_value": "137",
+          "mean_value": 18.294840294840295,
+          "std_dev": 29.72620769918849
+        },
+        "Statement.Entry.Amount.Value": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 997,
+          "sample_values": [
+            673733.0,
+            48848168.0,
+            1152343.0,
+            48848168.0,
+            13461349.0
+          ],
+          "min_value": 2.549999952,
+          "max_value": 778720000.0,
+          "mean_value": 8949351.31998381,
+          "std_dev": 39049243.942199536
+        },
+        "Statement.Entry.Amount.Currency": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 4,
+          "sample_values": [
+            "HUF",
+            "HUF",
+            "EUR",
+            "HUF",
+            "HUF"
+          ]
+        },
+        "Statement.Entry.CreditDebitIndicator": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 2,
+          "sample_values": [
+            "DBIT",
+            "CRDT",
+            "CRDT",
+            "DBIT",
+            "CRDT"
+          ]
+        },
+        "Statement.Entry.BookingDate.Date": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 28,
+          "sample_values": [
+            45426,
+            45426,
+            45426,
+            45426,
+            45426
+          ],
+          "min_value": 45404.0,
+          "max_value": 45443.0,
+          "mean_value": 45423.55901639344,
+          "std_dev": 11.29835341294764
+        },
+        "Statement.Entry.ValueDate.Date": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 40,
+          "sample_values": [
+            45426,
+            45426,
+            45426,
+            45426,
+            45426
+          ],
+          "min_value": "45402",
+          "max_value": "45443",
+          "mean_value": 45423.52252252252,
+          "std_dev": 11.299449813627248
+        },
+        "Statement.Entry.AccountServicerReference": {
+          "detected_type": "string",
+          "confidence": 0.984,
+          "subtype": "account",
+          "total_rows": 1221,
+          "non_null_rows": 1146,
+          "null_percentage": 6.142506142506143,
+          "unique_values": 870,
+          "sample_values": [
+            "7GYNK",
+            "040224CF7B100908",
+            "099940514H106934",
+            "099940514H141421",
+            "099940514H162553"
+          ]
+        },
+        "Statement.Entry.BankTransactionCode.Domain.Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 6,
+          "sample_values": [
+            "PMNT",
+            "PMNT",
+            "CAMT",
+            "PMNT",
+            "PMNT"
+          ]
+        },
+        "Statement.Entry.BankTransactionCode.Domain.Family.Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "account",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 11,
+          "sample_values": [
+            "CCRD",
+            "RCDT",
+            "ACCB",
+            "ICDT",
+            "RCDT"
+          ]
+        },
+        "Statement.Entry.BankTransactionCode.Domain.Family.SubFamilyCode": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 17,
+          "sample_values": [
+            "OTHR",
+            "STDO",
+            "ZABA",
+            "STDO",
+            "DMCT"
+          ]
+        },
+        "Statement.Entry.BankTransactionCode.Proprietary.Code": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 38,
+          "sample_values": [
+            43,
+            970,
+            642,
+            470,
+            802
+          ],
+          "min_value": "29",
+          "max_value": "970",
+          "mean_value": 457.0704340704341,
+          "std_dev": 258.6170374978332
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.References.PaymentInformationIdentification": {
+          "detected_type": "string",
+          "confidence": 0.8387096774193549,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 31,
+          "null_percentage": 97.46109746109745,
+          "unique_values": 31,
+          "sample_values": [
+            "PI24128GVPDTYFQC",
+            80508767,
+            "PI24145VYJMJLNBM",
+            80578404,
+            "PI24149SSSGTTVMK"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.References.EndToEndIdentification": {
+          "detected_type": "string",
+          "confidence": 0.8133874239350912,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 493,
+          "null_percentage": 59.62325962325963,
+          "unique_values": 376,
+          "sample_values": [
+            "?/VS/SS/KS8",
+            "?/VS/SS/KS8",
+            "?/VS/SS/KS8",
+            "2405131247-0000029",
+            "?/VS2401361/SS/KS0008"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.References.ClearingSystemReference": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 628,
+          "null_percentage": 48.56674856674857,
+          "unique_values": 534,
+          "sample_values": [
+            "E003682166300012",
+            "VBNG013543714911",
+            "KH2405142S003762",
+            "KH2405142S001946",
+            "KH2405142S001943"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.AmountDetails.InstructedAmount.Amount.Value": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 11,
+          "null_percentage": 99.09909909909909,
+          "unique_values": 8,
+          "sample_values": [
+            9241155.0,
+            15000.0,
+            20000.0,
+            25000.0,
+            5000.0
+          ],
+          "min_value": 5000.0,
+          "max_value": 9241155.0,
+          "mean_value": 1705929.4545454546,
+          "std_dev": 3225972.3891738863
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.AmountDetails.TransactionAmount.Amount.Value": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 80,
+          "null_percentage": 93.44799344799345,
+          "unique_values": 55,
+          "sample_values": [
+            1660919.0,
+            5473217.0,
+            9241155.0,
+            20000.0,
+            827532.0
+          ],
+          "min_value": 193.0,
+          "max_value": 16406165.0,
+          "mean_value": 1989246.65,
+          "std_dev": 3474342.2055068645
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.AmountDetails.TransactionAmount.Amount.Currency": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 80,
+          "null_percentage": 93.44799344799345,
+          "unique_values": 1,
+          "sample_values": [
+            "HUF",
+            "HUF",
+            "HUF",
+            "HUF",
+            "HUF"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.Charges.Amount.Value": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 279,
+          "null_percentage": 77.14987714987716,
+          "unique_values": 1,
+          "sample_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "mean_value": 0.0,
+          "std_dev": 0.0
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.Charges.CreditDebitIndicator": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 279,
+          "null_percentage": 77.14987714987716,
+          "unique_values": 1,
+          "sample_values": [
+            "CRDT",
+            "CRDT",
+            "CRDT",
+            "CRDT",
+            "CRDT"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.Charges.Rate": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 279,
+          "null_percentage": 77.14987714987716,
+          "unique_values": 1,
+          "sample_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min_value": 0.0,
+          "max_value": 0.0,
+          "mean_value": 0.0,
+          "std_dev": 0.0
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.Charges.Bearer": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 279,
+          "null_percentage": 77.14987714987716,
+          "unique_values": 2,
+          "sample_values": [
+            "SHA",
+            "SHA",
+            "SHA",
+            "SHA",
+            "SHA"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "account",
+          "total_rows": 1221,
+          "non_null_rows": 1216,
+          "null_percentage": 0.4095004095004095,
+          "unique_values": 189,
+          "sample_values": [
+            "Pannonia Bio Z\u00e1rtk\u00f6r\u0171en M\u0171k\u00f6d\u0151 R\u00e9sz",
+            "Rendszeres \u00e1tutal\u00e1s",
+            "\u00c1tvezet\u00e9s",
+            "Pannonia Bio Z\u00e1rtk\u00f6r\u0171en M\u0171k\u00f6d\u0151 R\u00e9sz",
+            "KALUTERM L\u00daD- \u00c9S EGY\u00c9B BAROMFITERM."
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.PostalAddress.AddressType": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 223,
+          "null_percentage": 81.73628173628174,
+          "unique_values": 1,
+          "sample_values": [
+            "ADDR",
+            "ADDR",
+            "ADDR",
+            "ADDR",
+            "ADDR"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.PostalAddress.Country": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 222,
+          "null_percentage": 81.81818181818183,
+          "unique_values": 14,
+          "sample_values": [
+            "AT",
+            "SK",
+            "SK",
+            "SK",
+            "DE"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.Identification.OrganisationIdentification.BICOrBEI": {
+          "detected_type": "string",
+          "confidence": 0.9411764705882353,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 17,
+          "null_percentage": 98.60769860769861,
+          "unique_values": 5,
+          "sample_values": [
+            "SUBASKBXXXX",
+            "SUBASKBXXXX",
+            "SUBASKBXXXX",
+            "BTRLRO22XXX",
+            "CIBHHUHBXXX"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.Identification.OrganisationIdentification.Other.Identification": {
+          "detected_type": "string",
+          "confidence": 0.6363636363636364,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 11,
+          "null_percentage": 99.09909909909909,
+          "unique_values": 5,
+          "sample_values": [
+            "1042366N",
+            "1042366N",
+            204810007,
+            "OTHER",
+            "1042366N"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.Identification.OrganisationIdentification.Other.SchemeName.Proprietary": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 2,
+          "null_percentage": 99.83619983619984,
+          "unique_values": 1,
+          "sample_values": [
+            "OTHER",
+            "OTHER"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Debtor.Identification.OrganisationIdentification.Other.Issuer": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 5,
+          "null_percentage": 99.59049959049959,
+          "unique_values": 1,
+          "sample_values": [
+            "CBI",
+            "CBI",
+            "CBI",
+            "CBI",
+            "CBI"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.DebtorAccount.Identification.IBAN": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 793,
+          "null_percentage": 35.053235053235056,
+          "unique_values": 106,
+          "sample_values": [
+            "HU51104040270002925200000006",
+            "HU25104040275052677055661063",
+            "HU08109180010000016430020002",
+            "HU76116000060000000083846816",
+            "HU30104040275052677055661070"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.DebtorAccount.Identification.Other.Identification": {
+          "detected_type": "string",
+          "confidence": 0.75625,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 320,
+          "null_percentage": 73.7919737919738,
+          "unique_values": 87,
+          "sample_values": [
+            104021422142200001593344,
+            104034285052683993743360,
+            "/AT383299000000093195",
+            "/SK4802000000003486965753",
+            "/SK4802000000003486965753"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.UltimateDebtor.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 16,
+          "null_percentage": 98.6895986895987,
+          "unique_values": 2,
+          "sample_values": [
+            "OCCASIO D.O.O.",
+            "ISTENHEGYI UT 101/D 1125 BUDAPEST M",
+            "ISTENHEGYI UT 101/D 1125 BUDAPEST M",
+            "ISTENHEGYI UT 101/D 1125 BUDAPEST M",
+            "ISTENHEGYI UT 101/D 1125 BUDAPEST M"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Creditor.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "company",
+          "total_rows": 1221,
+          "non_null_rows": 1221,
+          "null_percentage": 0.0,
+          "unique_values": 270,
+          "sample_values": [
+            "K\u00e1rtya felt\u00f6lt\u00e9s",
+            "Pannonia Bio Z\u00e1rtk\u00f6r\u0171en M\u0171k\u00f6d\u0151 R\u00e9sz",
+            "Pannonia Bio Z\u00e1rtk\u00f6r\u0171en M\u0171k\u00f6d\u0151 R\u00e9sz",
+            "Standing order",
+            "Pannonia Bio Z\u00e1rtk\u00f6r\u0171en M\u0171k\u00f6d\u0151 R\u00e9sz"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Creditor.PostalAddress.AddressType": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 125,
+          "null_percentage": 89.76248976248976,
+          "unique_values": 1,
+          "sample_values": [
+            "ADDR",
+            "ADDR",
+            "ADDR",
+            "ADDR",
+            "ADDR"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Creditor.PostalAddress.Country": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 1,
+          "null_percentage": 99.91809991809993,
+          "unique_values": 1,
+          "sample_values": [
+            "HU"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.Creditor.Identification.OrganisationIdentification.Other.Issuer": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 5,
+          "null_percentage": 99.59049959049959,
+          "unique_values": 1,
+          "sample_values": [
+            "CBI",
+            "CBI",
+            "CBI",
+            "CBI",
+            "CBI"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.CreditorAccount.Identification.IBAN": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 861,
+          "null_percentage": 29.484029484029485,
+          "unique_values": 201,
+          "sample_values": [
+            "HU51104040270002925200000006",
+            "HU50104040275052677055661001",
+            "HU25104040275052677055661063",
+            "HU25104040275052677055661063",
+            "HU25104040275052677055661063"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.CreditorAccount.Identification.Other.Identification": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 1221,
+          "non_null_rows": 59,
+          "null_percentage": 95.16789516789517,
+          "unique_values": 48,
+          "sample_values": [
+            1.02000504661358e+23,
+            1.04029085052697e+23,
+            1.04024275052668e+23,
+            1.04040275052677e+23,
+            1.04040275052677e+23
+          ],
+          "min_value": 1353211.0,
+          "max_value": 1.04090150000773e+23,
+          "mean_value": 9.504007039534972e+22,
+          "std_dev": 2.917349856083862e+22
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedParties.UltimateCreditor.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 6,
+          "null_percentage": 99.5085995085995,
+          "unique_values": 1,
+          "sample_values": [
+            "PANNONIA BIO ZRT",
+            "PANNONIA BIO ZRT",
+            "PANNONIA BIO ZRT",
+            "PANNONIA BIO ZRT",
+            "PANNONIA BIO ZRT"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedAgents.DebtorAgent.FinancialInstitutionIdentification.BIC": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 81,
+          "null_percentage": 93.36609336609337,
+          "unique_values": 9,
+          "sample_values": [
+            "OKHBHUHB",
+            "OTPVHUHB",
+            "GIBAHUHB",
+            "CIBHHUHB",
+            "MKKBHUHB"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedAgents.DebtorAgent.BranchIdentification.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "company",
+          "total_rows": 1221,
+          "non_null_rows": 871,
+          "null_percentage": 28.665028665028665,
+          "unique_values": 60,
+          "sample_values": [
+            "K&H Bank Zrt. 402 Budapest",
+            "K&H Bank Zrt. 402 Budapest",
+            "UniCredit Bank Hungary Zrt. Head Office",
+            "K and H Zrt. 214 Budapest",
+            "K&H Bank Zrt. 342 Debrecen"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedAgents.CreditorAgent.FinancialInstitutionIdentification.BIC": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 279,
+          "null_percentage": 77.14987714987716,
+          "unique_values": 3,
+          "sample_values": [
+            "OKHBHUHBXXX",
+            "OKHBHUHB",
+            "OKHBHUHB",
+            "OKHBHUHB",
+            "OKHBHUHBXXX"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.RelatedAgents.CreditorAgent.BranchIdentification.Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "company",
+          "total_rows": 1221,
+          "non_null_rows": 905,
+          "null_percentage": 25.88042588042588,
+          "unique_values": 97,
+          "sample_values": [
+            "K&H Bank Zrt. 402 Budapest",
+            "K&H Bank Zrt. 402 Budapest",
+            "K&H Bank Zrt. 402 Budapest",
+            "K&H Bank Zrt. 402 Budapest",
+            "K&H Bank Zrt. 402 Budapest"
+          ]
+        },
+        "Statement.Entry.EntryDetails.TransactionDetails.AdditionalTransactionInformation": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 1221,
+          "non_null_rows": 12,
+          "null_percentage": 99.01719901719902,
+          "unique_values": 10,
+          "sample_values": [
+            "T\u00d3TH ZITA -400000.00 HUF    -400000.00 HUF 2024/05/22 00:00 BEKE TER 13.",
+            "FEKETE CSILLA  2024/05/22 00:00 \u00c9VES K\u00c1RTYAD\u00cdJ",
+            "2 felhaszn\u00e1l\u00f3",
+            "0009 \u00fcz. 10404027-00029252-00000006Id\u0151szak 2024. M\u00e1jus",
+            "0078 \u00fcz. 10404027-50526770-55661104Id\u0151szak 2024. M\u00e1jus"
+          ]
+        }
+      },
+      "shape": [
+        1221,
+        56
+      ],
+      "memory_usage": "2666981",
+      "stored_at": "2025-08-03 05:06:08.101018"
+    },
+    "indexes": [
+      "date_ranges",
+      "amount_ranges",
+      "category_lookup",
+      "hash_indexes"
+    ]
+  },
+  "exported_at": "2025-08-03T05:06:15.562721"
+}

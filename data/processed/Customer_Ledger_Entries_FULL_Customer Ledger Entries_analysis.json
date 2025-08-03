@@ -1,0 +1,755 @@
+{
+  "dataset_name": "Customer_Ledger_Entries_FULL_Customer Ledger Entries",
+  "storage_info": {
+    "name": "Customer_Ledger_Entries_FULL_Customer Ledger Entries",
+    "storage_type": "hybrid",
+    "metadata": {
+      "column_types": {
+        "Posting Date": {
+          "detected_type": "date",
+          "confidence": 1.0,
+          "subtype": "standard_date",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 158,
+          "sample_values": [
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00"
+          ],
+          "date_range": {
+            "min": "2023-12-31 00:00:00",
+            "max": "2024-06-19 00:00:00"
+          }
+        },
+        "VAT Date": {
+          "detected_type": "date",
+          "confidence": 1.0,
+          "subtype": "standard_date",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 202,
+          "sample_values": [
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00"
+          ],
+          "date_range": {
+            "min": "2023-12-31 00:00:00",
+            "max": "2024-08-08 00:00:00"
+          }
+        },
+        "Document Type": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "description",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 3,
+          "sample_values": [
+            "Credit Memo",
+            "Invoice",
+            "Invoice",
+            "Invoice",
+            "Invoice"
+          ]
+        },
+        "Include Sales Advance Payment Use": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 2,
+          "sample_values": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "Advance Doc. Type": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4,
+          "sample_values": [
+            " ",
+            " ",
+            " ",
+            " ",
+            " "
+          ]
+        },
+        "Document No.": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 5480,
+          "sample_values": [
+            "OPENSA_0001",
+            "OPENSA_0002",
+            "OPENSA_0003",
+            "OPENSA_0004",
+            "OPENSA_0005"
+          ]
+        },
+        "Customer No.": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 211,
+          "sample_values": [
+            "CTTP000002",
+            "CTTP000002",
+            "CTTP000005",
+            "CTTP000005",
+            "CTTP000005"
+          ]
+        },
+        "Customer Name": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "company",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 215,
+          "sample_values": [
+            "Mitsui & Co. Deutschland GmbH",
+            "Mitsui & Co. Deutschland GmbH",
+            "Borsari E & C SRL",
+            "Borsari E & C SRL",
+            "Borsari E & C SRL"
+          ]
+        },
+        "Description": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "description",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4511,
+          "sample_values": [
+            "Customer opening",
+            "Customer opening",
+            "Customer opening",
+            "Customer opening",
+            "Customer opening"
+          ]
+        },
+        "Open": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 2,
+          "sample_values": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "Cost Center": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 1458,
+          "null_percentage": 73.5149863760218,
+          "unique_values": 7,
+          "sample_values": [
+            "CC60.SA010",
+            "CC60.SA010",
+            "CC60.SA010",
+            "CC60.SA010",
+            "CC60.SA010"
+          ]
+        },
+        "Product": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 1,
+          "null_percentage": 99.98183469573115,
+          "unique_values": 1,
+          "sample_values": [
+            "WDGS"
+          ]
+        },
+        "Currency Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 2476,
+          "null_percentage": 55.02270663033606,
+          "unique_values": 3,
+          "sample_values": [
+            "HUF",
+            "HUF",
+            "HUF",
+            "HUF",
+            "HUF"
+          ]
+        },
+        "Original Amount": {
+          "detected_type": "number",
+          "confidence": 0.986,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4776,
+          "sample_values": [
+            -170655.72,
+            607559.4,
+            7546.74,
+            67712.7,
+            4302.0
+          ],
+          "min_value": -532969969.0,
+          "max_value": 532969969.0,
+          "mean_value": 1886028.7373623978,
+          "std_dev": 35521295.720271595
+        },
+        "Amount": {
+          "detected_type": "number",
+          "confidence": 0.986,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4776,
+          "sample_values": [
+            -170655.72,
+            607559.4,
+            7546.74,
+            67712.7,
+            4302.0
+          ],
+          "min_value": -532969969.0,
+          "max_value": 532969969.0,
+          "mean_value": 1886028.7373623978,
+          "std_dev": 35521295.720271595
+        },
+        "Amount (LCY)": {
+          "detected_type": "number",
+          "confidence": 0.957,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4820,
+          "sample_values": [
+            -170655.72,
+            607559.4,
+            7546.74,
+            67712.7,
+            4302.0
+          ],
+          "min_value": -150020073.1,
+          "max_value": 150020073.1,
+          "mean_value": 69214.84413987285,
+          "std_dev": 2870626.912047752
+        },
+        "Remaining Amount": {
+          "detected_type": "number",
+          "confidence": 0.994,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1398,
+          "sample_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min_value": -8460468.0,
+          "max_value": 36719104.0,
+          "mean_value": 582540.7545613078,
+          "std_dev": 2297397.7350719185
+        },
+        "Available Advance": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1,
+          "sample_values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "min_value": "0",
+          "max_value": "0",
+          "mean_value": 0.0,
+          "std_dev": 0.0
+        },
+        "Remaining Amt. (LCY)": {
+          "detected_type": "number",
+          "confidence": 0.993,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1408,
+          "sample_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min_value": -1405196.85,
+          "max_value": 1540170.71,
+          "mean_value": 20796.25154586739,
+          "std_dev": 132409.45006360096
+        },
+        "Sales (LCY)": {
+          "detected_type": "number",
+          "confidence": 0.982,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 4157,
+          "sample_values": [
+            -170655.72,
+            607559.4,
+            7546.74,
+            67712.7,
+            4302.0
+          ],
+          "min_value": -150020073.1,
+          "max_value": 150020073.1,
+          "mean_value": 67980.35492279746,
+          "std_dev": 2868776.8831485617
+        },
+        "Due Date": {
+          "detected_type": "date",
+          "confidence": 1.0,
+          "subtype": "standard_date",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 232,
+          "sample_values": [
+            "2023-12-08 00:00:00",
+            "2024-01-05 00:00:00",
+            "2023-12-18 00:00:00",
+            "2023-12-25 00:00:00",
+            "2024-01-01 00:00:00"
+          ],
+          "date_range": {
+            "min": "2023-10-17 00:00:00",
+            "max": "2024-08-09 00:00:00"
+          }
+        },
+        "Pmt. Discount Date": {
+          "detected_type": "date",
+          "confidence": 1.0,
+          "subtype": "standard_date",
+          "total_rows": 5505,
+          "non_null_rows": 2374,
+          "null_percentage": 56.875567665758396,
+          "unique_values": 122,
+          "sample_values": [
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00"
+          ],
+          "date_range": {
+            "min": "2023-12-31 00:00:00",
+            "max": "2024-06-19 00:00:00"
+          }
+        },
+        "Pmt. Disc. Tolerance Date": {
+          "detected_type": "date",
+          "confidence": 1.0,
+          "subtype": "standard_date",
+          "total_rows": 5505,
+          "non_null_rows": 2374,
+          "null_percentage": 56.875567665758396,
+          "unique_values": 122,
+          "sample_values": [
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00",
+            "2023-12-31 00:00:00"
+          ],
+          "date_range": {
+            "min": "2023-12-31 00:00:00",
+            "max": "2024-06-19 00:00:00"
+          }
+        },
+        "Original Pmt. Disc. Possible": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1,
+          "sample_values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "min_value": "0",
+          "max_value": "0",
+          "mean_value": 0.0,
+          "std_dev": 0.0
+        },
+        "Remaining Pmt. Disc. Possible": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1,
+          "sample_values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "min_value": "0",
+          "max_value": "0",
+          "mean_value": 0.0,
+          "std_dev": 0.0
+        },
+        "Max. Payment Tolerance": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 5,
+          "sample_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min_value": -10.0,
+          "max_value": 10.0,
+          "mean_value": 0.3400000000000001,
+          "std_dev": 1.8217602256519494
+        },
+        "Payment Method Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5315,
+          "null_percentage": 3.451407811080836,
+          "unique_values": 4,
+          "sample_values": [
+            "BANK",
+            "BANK",
+            "BANK",
+            "BANK",
+            "BANK"
+          ]
+        },
+        "Company Bank Account No.": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 5505,
+          "non_null_rows": 4673,
+          "null_percentage": 15.113533151680292,
+          "unique_values": 9,
+          "sample_values": [
+            "3000-003-105",
+            "3000-003-105",
+            "3000-003-105",
+            "3000-003-105",
+            "3000-003-105"
+          ],
+          "min_value": NaN,
+          "max_value": NaN,
+          "mean_value": NaN,
+          "std_dev": NaN
+        },
+        "Partner Bank Account No.": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 3637,
+          "null_percentage": 33.932788374205266,
+          "unique_values": 1,
+          "sample_values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "min_value": 1.0,
+          "max_value": 1.0,
+          "mean_value": 1.0,
+          "std_dev": 0.0
+        },
+        "On Hold": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Entry No.": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "integer",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 5505,
+          "sample_values": [
+            480,
+            482,
+            484,
+            486,
+            488
+          ],
+          "min_value": "480",
+          "max_value": "1051128",
+          "mean_value": 351217.817075386,
+          "std_dev": 283753.2113418136
+        },
+        "Exported to Payment File": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5505,
+          "null_percentage": 0.0,
+          "unique_values": 1,
+          "sample_values": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "Message to Recipient": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Recipient Bank Account": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 3637,
+          "null_percentage": 33.932788374205266,
+          "unique_values": 1,
+          "sample_values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "min_value": 1.0,
+          "max_value": 1.0,
+          "mean_value": 1.0,
+          "std_dev": 0.0
+        },
+        "Ledger Analytic": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Item": {
+          "detected_type": "number",
+          "confidence": 1.0,
+          "subtype": "decimal",
+          "total_rows": 5505,
+          "non_null_rows": 4,
+          "null_percentage": 99.92733878292461,
+          "unique_values": 3,
+          "sample_values": [
+            "12.102.1003",
+            "12.101.1002",
+            "22.107.1001",
+            "22.107.1001"
+          ],
+          "min_value": NaN,
+          "max_value": NaN,
+          "mean_value": NaN,
+          "std_dev": NaN
+        },
+        "Employee Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Fixed Asset": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Call_off Code": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Counterparty": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 5504,
+          "null_percentage": 0.018165304268846504,
+          "unique_values": 211,
+          "sample_values": [
+            "CTTP000002",
+            "CTTP000002",
+            "CTTP000005",
+            "CTTP000005",
+            "CTTP000005"
+          ]
+        },
+        "M-B Transfer ID": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "M-B Applies-to ID": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "empty",
+          "total_rows": 5505,
+          "non_null_rows": 0,
+          "null_percentage": 100.0,
+          "unique_values": 0,
+          "sample_values": []
+        },
+        "Order No.": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 515,
+          "null_percentage": 90.64486830154405,
+          "unique_values": 507,
+          "sample_values": [
+            "SOETH24-00112",
+            "SODDG24-00159",
+            "SODDG24-00225",
+            "SOOIL24-00026",
+            "SOOIL24-00037"
+          ]
+        },
+        "Document Subtype": {
+          "detected_type": "string",
+          "confidence": 1.0,
+          "subtype": "string",
+          "total_rows": 5505,
+          "non_null_rows": 4106,
+          "null_percentage": 25.413260672116255,
+          "unique_values": 17,
+          "sample_values": [
+            "SA_OTH",
+            "SA_DDG",
+            "SA_DDG",
+            "SA_DDG",
+            "SA_DDG"
+          ]
+        }
+      },
+      "shape": [
+        5505,
+        44
+      ],
+      "memory_usage": "5449649",
+      "stored_at": "2025-08-03 05:06:15.425572"
+    },
+    "indexes": [
+      "date_ranges",
+      "amount_ranges",
+      "category_lookup",
+      "hash_indexes"
+    ]
+  },
+  "exported_at": "2025-08-03T05:06:15.683356"
+}
